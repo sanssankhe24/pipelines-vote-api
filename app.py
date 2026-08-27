@@ -4,7 +4,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
-    return "Hello from OpenShift Tekton Pipeline!"
+    return "Hello from OpenShift Tekton Pipeline. This is Version 2 !"
 
 @app.route("/health")
 def health():
