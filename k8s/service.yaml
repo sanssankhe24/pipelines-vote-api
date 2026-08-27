@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: pipelines-vote-api
+spec:
+  selector:
+    app: pipelines-vote-api
+  ports:
+    - port: 8080
+      targetPort: 8080
+  type: ClusterIP

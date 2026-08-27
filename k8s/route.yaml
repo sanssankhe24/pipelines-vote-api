@@ -1,0 +1,10 @@
+apiVersion: route.openshift.io/v1
+kind: Route
+metadata:
+  name: pipelines-vote-api
+spec:
+  to:
+    kind: Service
+    name: pipelines-vote-api
+  port:
+    targetPort: 8080
